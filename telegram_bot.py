@@ -48,7 +48,7 @@ from matchmaker import (
 )
 
 
-TELEGRAM_BOT_TOKEN = "5612236798:AAGI4BGnTp-5Eg859VO2hNOPnpBylnIeZZk"
+TELEGRAM_BOT_TOKEN = "8880549145:AAE1AqjwpeQVWcUMNdliA7WAlyCKGnz3amU"
 
 GENDER_OPTIONS = [
     ("Male", "male"),
